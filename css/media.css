@@ -1,0 +1,14 @@
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .container:first-of-type {
+    padding: 15px;
+  }
+
+  #addBtn,
+  #updateBtn {
+    width: 100%;
+  }
+}

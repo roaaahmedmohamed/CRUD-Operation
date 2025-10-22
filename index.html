@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/media.css" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <h1 class="text-center mt-2 mb-4">
+      <i class="fa-solid fa-cart-shopping"></i>Product Mangement System
+    </h1>
+    <div class="container">
+      <div class="row">
+        <div class="form-floating mb-3 p-2">
+          <input
+            type="text"
+            class="form-control"
+            id="productName"
+            placeholder="name"
+            oninput="validateProductInputs(this)"
+          />
+
+          <div class="alert alert-danger d-none" role="alert">
+            Name must start with a capital letter and be 3-30 letters only.
+          </div>
+
+          <label for="productName">Product Name</label>
+        </div>
+
+        <div class="form-floating mb-3 p-2">
+          <input
+            type="number"
+            class="form-control"
+            id="productPrice"
+            placeholder="1234"
+            oninput="validateProductInputs(this)"
+          />
+
+          <div class="alert alert-danger d-none" role="alert">
+            Price must be between 100 and 100000.
+          </div>
+
+          <label for="productPrice">Product Price</label>
+        </div>
+
+        <div class="form-floating mb-3 p-2">
+          <input
+            type="text"
+            class="form-control"
+            id="productCategory"
+            placeholder="1234"
+            oninput="validateProductInputs(this)"
+          />
+
+          <div class="alert alert-danger d-none" role="alert">
+            Category must be one of: tv, mobile, screen, laptop.
+          </div>
+
+          <label for="productCategory">Product Category</label>
+        </div>
+
+        <div class="form-floating p-2">
+          <textarea
+            class="form-control"
+            placeholder="Leave a comment here"
+            id="productDescription"
+            style="height: 100px"
+            oninput="validateProductInputs(this)"
+          ></textarea>
+
+          <div class="alert alert-danger d-none" role="alert">
+            Description must be 10-200 characters long and meaningful.
+          </div>
+
+          <label for="productDescription">Description</label>
+        </div>
+
+        <div class="form-floating mt-3 p-2">
+          <input
+            type="file"
+            accept="image/*"
+            class="form-control"
+            id="productImage"
+            placeholder="1234"
+            oninput="validateProductInputs(this)"
+          />
+
+          <div class="alert alert-danger d-none" role="alert">
+            Image must be a valid .jpg, .jpeg, or .png file.
+          </div>
+
+          <label for="productImage">Product Image</label>
+        </div>
+      </div>
+
+      <button
+        id="addBtn"
+        class="btn btn-primary mt-2 ms-auto d-block"
+        onclick="addProduct()"
+        disabled
+      >
+        <i class="fa-solid fa-plus"></i>Add
+      </button>
+      <button
+        id="updateBtn"
+        class="btn btn-success mt-2 ms-auto d-block d-none"
+        onclick="updateProduct()"
+      >
+        <i class="fa-solid fa-square-pen"></i>Update
+      </button>
+    </div>
+
+    <div class="container">
+      <div class="form-floating mt-3">
+        <input
+          type="search"
+          oninput="searchProducts(this.value)"
+          class="form-control my-3"
+          id="productSearch"
+          placeholder="1234"
+        />
+        <label for="productSearch"
+          ><i class="fa-solid fa-magnifying-glass fa-flip-horizontal"></i>Search
+          Product name...</label
+        >
+      </div>
+
+      <div class="table-responsive">
+        <table class="table text-center table-hover table-striped">
+          <thead>
+            <tr>
+              <th scope="col">NO.</th>
+              <th scope="col">Image</th>
+              <th scope="col">Name</th>
+              <th scope="col">Price</th>
+              <th scope="col">Category</th>
+              <th scope="col">Description</th>
+              <th scope="col">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="myBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <script src="./js/index.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/all.min.js"></script>
+  </body>
+</html>

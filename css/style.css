@@ -1,0 +1,139 @@
+body {
+  background: linear-gradient(to right, #abbaab, #d8d7d7);
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+  color: #114352;
+  padding-bottom: 50px;
+}
+
+h1 {
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #585f58;
+  text-shadow: 0 2px 6px rgba(52, 103, 119, 0.3);
+}
+
+.container:first-of-type {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 25px;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: all 0.4s ease;
+}
+
+.container:first-of-type:hover {
+  transform: translateY(-3px);
+}
+
+.form-floating input,
+.form-floating textarea {
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1.5px solid #c9d6cf;
+  border-radius: 12px;
+  color: #114352;
+  transition: all 0.3s ease;
+}
+
+.form-floating label {
+  color: #5e7d77;
+}
+
+
+.alert {
+  font-size: 14px;
+  margin-top: 5px;
+  border-radius: 8px;
+  background-color: rgba(255, 91, 91, 0.15);
+  color: #b00020;
+  border: 1px solid rgba(255, 91, 91, 0.3);
+}
+
+#addBtn,
+#updateBtn {
+  width: fit-content;
+  padding: 10px 24px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+  border: none;
+  transition: all 0.3s ease;
+  color: #fff;
+}
+
+#addBtn {
+  background: linear-gradient(90deg, #2c5c4e, #5eb8ad);
+}
+
+#addBtn:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 12px rgba(109, 191, 167, 0.4);
+}
+
+#updateBtn {
+  background: linear-gradient(90deg, #5ca86f, #3e8b5e);
+}
+
+#updateBtn:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 12px rgba(62, 139, 94, 0.4);
+}
+
+#productSearch {
+  background: #fff;
+  color: #114352;
+  border-radius: 12px;
+  border: 1.5px solid #c9d6cf;
+  transition: 0.3s;
+}
+
+#productSearch:focus {
+  border-color: #6dbfa7;
+  box-shadow: 0 0 6px rgba(109, 191, 167, 0.3);
+}
+
+label[for="productSearch"] {
+  color: #5e7d77;
+}
+
+.table {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.table thead {
+  background: linear-gradient(90deg, #6dbfa7, #5eb8ad);
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table th {
+  padding: 14px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.table td {
+  background-color: #f9fbfa;
+  vertical-align: middle;
+  padding: 12px;
+  transition: 0.3s;
+}
+
+.table tbody tr:hover td {
+  background-color: #e3f3ee;
+}
+
+.table img {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  object-fit: cover;
+}
